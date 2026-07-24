@@ -1,5 +1,5 @@
 import React from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { Link, NavLink, useNavigate } from 'react-router-dom'
 import { IoIosHeart } from "react-icons/io";
 import { IoBagHandle } from "react-icons/io5";
 import { IoSearchSharp } from "react-icons/io5";
@@ -9,6 +9,7 @@ import { useEffect } from 'react';
 import { useCart } from '../../context/CartContext'
 import { useWishlist } from '../../context/WishlistContext'
 import ProductsList from '../ProductsList/ProductsList'
+import Logo from '../../logo/hfllp.png'
 
 const Navbar = () => {
     const navigate = useNavigate()
@@ -73,22 +74,22 @@ const Navbar = () => {
     return (
         <header className={`bg-white fixed top-0 right-0 left-0 z-50 ${isScrolled ? `drop-shadow-[0_4px_25px_rgba(0,0,0,.5)]` : ''}`}>
             <nav className='max-w-[1400px] mx-auto px-10 md:h-[14vh] h-[12vh] flex justify-between items-center p-4'>
-                <Link to='/' className='text-3xl font-bold'>
-                    Gr<span className='text-orange-500 uppercase'>o</span>cify
+                <Link to='/' className='flex items-center'>
+                    <img src={Logo} alt='HFLLP Logo' className='h-24 w-52 object-contain' />
                 </Link>
                 {/* Desktop Menu */}
                 <ul className='md:flex item-center capital-letter gap-x-15 hidden'>
                     <li>
-                        <Link to='/' className='tracking-wide text-orange-500'>Home</Link>
+                        <NavLink to='/' end className={({ isActive }) => `tracking-wide transition-colors ${isActive ? 'text-orange-500' : 'text-zinc-800 hover:text-orange-500'}`}>Home</NavLink>
                     </li>
                     <li>
-                        <Link to='/about' className='tracking-wide text-zinc-800 hover:text-orange-500 transition-colors'>About Us</Link>
+                        <NavLink to='/about' className={({ isActive }) => `tracking-wide transition-colors ${isActive ? 'text-orange-500' : 'text-zinc-800 hover:text-orange-500'}`}>About Us</NavLink>
                     </li>
                     <li>
-                        <Link to='/contact' className='tracking-wide text-zinc-800 hover:text-orange-500 transition-colors'>Contact Us</Link>
+                        <NavLink to='/contact' className={({ isActive }) => `tracking-wide transition-colors ${isActive ? 'text-orange-500' : 'text-zinc-800 hover:text-orange-500'}`}>Contact Us</NavLink>
                     </li>
                     <li>
-                        <Link to='/allproducts' className='tracking-wide text-zinc-800 hover:text-orange-500 transition-colors'>Products</Link>
+                        <NavLink to='/allproducts' className={({ isActive }) => `tracking-wide transition-colors ${isActive ? 'text-orange-500' : 'text-zinc-800 hover:text-orange-500'}`}>Products</NavLink>
                     </li>
                 </ul>
 
@@ -165,16 +166,16 @@ const Navbar = () => {
 
                 <ul className={`flex flex-col gap-y-12 bg-orange-500/15 backdrop-blur-xl rounded-xl p-10 item-center capital-letter shadow-xl gap-x-15 md:hidden absolute top-30 -left-full transform -translate-x-1/2 ${showMenu ? 'left-1/2 transition-all duration-500 ease-in-out' : '-left-full'}`}>
                     <li>
-                        <Link to='/' className='tracking-wide text-orange-500' onClick={toggleMenu}>Home</Link>
+                        <NavLink to='/' end className={({ isActive }) => `tracking-wide transition-colors ${isActive ? 'text-orange-500' : 'text-zinc-800 hover:text-orange-500'}`} onClick={toggleMenu}>Home</NavLink>
                     </li>
                     <li>
-                        <Link to='/about' className='tracking-wide text-zinc-800 hover:text-orange-500' onClick={toggleMenu}>About Us</Link>
+                        <NavLink to='/about' className={({ isActive }) => `tracking-wide transition-colors ${isActive ? 'text-orange-500' : 'text-zinc-800 hover:text-orange-500'}`} onClick={toggleMenu}>About Us</NavLink>
                     </li>
                     <li>
-                        <Link to='/contact' className='tracking-wide text-zinc-800 hover:text-orange-500' onClick={toggleMenu}>Contact Us</Link>
+                        <NavLink to='/contact' className={({ isActive }) => `tracking-wide transition-colors ${isActive ? 'text-orange-500' : 'text-zinc-800 hover:text-orange-500'}`} onClick={toggleMenu}>Contact Us</NavLink>
                     </li>
                     <li>
-                        <Link to='/allproducts' className='tracking-wide text-zinc-800 hover:text-orange-500' onClick={toggleMenu}>Products</Link>
+                        <NavLink to='/allproducts' className={({ isActive }) => `tracking-wide transition-colors ${isActive ? 'text-orange-500' : 'text-zinc-800 hover:text-orange-500'}`} onClick={toggleMenu}>Products</NavLink>
                     </li>
 
                     {/* Responsive Input filed */}

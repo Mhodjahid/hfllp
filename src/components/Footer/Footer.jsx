@@ -8,13 +8,13 @@ const Footer = () => {
                 {/* Logo & Description */}
                 <div>
                     <a href="/" className='text-3xl font-bold'>
-                        Gr<span className='text-orange-500 uppercase'>o</span>cify
+                        H<span className='text-orange-500 uppercase'>F</span>L<span className='text-orange-500 uppercase'>L</span>P
                     </a>
                     <p className='text-zinc-600 mt-6'>
                         Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dicta dolor officia, adipisci sed at maiores aliquid explicabo eum minus blanditiis dolore numquam.
                     </p>
                     <p className='text-zinc-800 mt-6 font-semibold'>
-                        2026 &copy; All Rights Reserved
+                        May 15, 2026 &copy; Highland Feast LLP Active Limited Liability Partnership Firm Incorporated.
                     </p>
                 </div>
 

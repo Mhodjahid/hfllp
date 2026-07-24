@@ -2,7 +2,7 @@ import React from 'react'
 import Heading from '../Heading/Heading'
 import { FaHeart, FaLeaf, FaShieldAlt } from "react-icons/fa";
 import { FaSeedling } from 'react-icons/fa6';
-import Basket from '../../assets/images/basket-full-vegetables.png'
+import Basket from '../../assets/images/grocery.png'
 import AnimatedSection from '../AnimatedSection/AnimatedSection'
 
 const Values = () => {

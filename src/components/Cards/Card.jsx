@@ -51,7 +51,7 @@ const Card = ({ id, image, name, price }) => {
             <div className='text-center mt-5'>
                 <h3 className='text-1xl font-semibold'>{name}</h3>
                 <p className='text-1xl font-bold mt-4 mb-3'>Rs: {price.toFixed(2)}</p>
-                <Link to="/allproducts" className='bg-gradient-to-b from-orange-600 to-orange-500 text-white px-6 py-3 rounded-lg text-lg hover:scale-105 transition-all duration-300 ease-in-out hover:shadow-lg cursor-pointer inline-block'>Shop Now</Link>
+                <Link to={`/product/${id}`} className='bg-gradient-to-b from-orange-600 to-orange-500 text-white px-6 py-3 rounded-lg text-lg hover:scale-105 transition-all duration-300 ease-in-out hover:shadow-lg cursor-pointer inline-block'>Shop Now</Link>
             </div>
         </div >
     )

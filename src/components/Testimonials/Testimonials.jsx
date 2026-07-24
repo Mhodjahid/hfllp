@@ -8,8 +8,6 @@ import { IoIosArrowBack, IoIosArrowForward } from "react-icons/io";
 import Customer1 from '../../assets/images/customer1.jpg'
 import Customer2 from '../../assets/images/customer2.jpg'
 import Customer3 from '../../assets/images/customer3.jpg'
-import Customer4 from '../../assets/images/customer4.jpg'
-import Customer5 from '../../assets/images/customer5.jpg'
 import { MdOutlineStarPurple500 } from "react-icons/md";
 import AnimatedSection from '../AnimatedSection/AnimatedSection'
 
@@ -96,7 +94,7 @@ export default Testimonials
 const review = [
     {
         id: 1,
-        name: 'Emily Johnson',
+        name: 'Mohammed Alam',
         profession: 'Food Blogger',
         rating: 3,
         para: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis maiores ipsa ratione laboriosam, dicta voluptatem eius voluptatibus quae veritatis minima consequuntur odio laudantium.',
@@ -104,7 +102,7 @@ const review = [
     },
     {
         id: 2,
-        name: 'David Smith',
+        name: 'Mohammed Zahid',
         profession: 'Chef',
         rating: 4,
         para: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis maiores ipsa ratione laboriosam, dicta voluptatem eius voluptatibus quae veritatis minima consequuntur odio laudantium.',
@@ -112,7 +110,7 @@ const review = [
     },
     {
         id: 3,
-        name: 'Aliya Zehra',
+        name: 'Mohammed Shahid',
         profession: 'Model',
         rating: 3,
         para: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis maiores ipsa ratione laboriosam, dicta voluptatem eius voluptatibus quae veritatis minima consequuntur odio laudantium.',
@@ -120,11 +118,11 @@ const review = [
     },
     {
         id: 4,
-        name: 'Carlos Mendes',
+        name: 'Mohammed',
         profession: 'Fitness Coach',
         rating: 5,
         para: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis maiores ipsa ratione laboriosam, dicta voluptatem eius voluptatibus quae veritatis minima consequuntur odio laudantium.',
-        image: Customer4,
+        image: Customer1,
     },
     {
         id: 5,
@@ -132,7 +130,7 @@ const review = [
         profession: 'Nutritionist',
         rating: 3,
         para: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis maiores ipsa ratione laboriosam, dicta voluptatem eius voluptatibus quae veritatis minima consequuntur odio laudantium.',
-        image: Customer5,
+        image: Customer2,
     },
 
 ]

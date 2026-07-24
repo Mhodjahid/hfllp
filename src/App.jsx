@@ -21,6 +21,7 @@ import AboutUs from './components/AboutUs/AboutUs'
 import ContactUs from './components/ContactUs/ContactUs'
 import Checkout from './components/Checkout/Checkout'
 import Wishlist from './components/Wishlist/Wishlist'
+import ProductDetail from './components/ProductDetail/ProductDetail'
 
 const HomePage = () => {
   return (
@@ -55,6 +56,7 @@ const App = () => {
               <Route path="/contact" element={<ContactUs />} />
               <Route path="/checkout" element={<Checkout />} />
               <Route path="/wishlist" element={<Wishlist />} />
+              <Route path="/product/:id" element={<ProductDetail />} />
             </Routes>
             <Footer />
           </div>

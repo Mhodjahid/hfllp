@@ -8,28 +8,24 @@ import Eggs from '../../assets/images/eggs.png';
 import Vegetable from '../../assets/images/Vegetables.png';
 import Shrimp from '../../assets/images/shrimp.png';
 import Tofu from '../../assets/images/tofu.png';
-import Kivi from '../../assets/images/kiwi.png';
+import Kiwi from '../../assets/images/kiwi.png';
 import Beef from '../../assets/images/beef.png';
 import Capsicum from '../../assets/images/capsicum.png';
 import Yogurt from '../../assets/images/yogurt.png';
 import Tilapia from '../../assets/images/tilapia.png';
 import PineApple from '../../assets/images/pineapple.png';
 import SliceCheese from '../../assets/images/slice-cheese.png';
-import RicottaCheese from '../../assets/images/ricotta-cheese.png';
 import Eggplant from '../../assets/images/eggplant.png';
 import Kale from '../../assets/images/kale.png';
 import Grapes from '../../assets/images/grapes.png';
 import Salmon from '../../assets/images/salmon.png';
-import CondenedMilk from '../../assets/images/condensed-milk.png';
-import LettuceLeaf from '../../assets/images/Lettuce.png';
-
-
-
+import LettuceLeaf from '../../assets/images/lettuce.png';
+import Banana from '../../assets/images/banana.png';
 
 const ProductsList = [
     {
         id: 1,
-        name: 'Stawberry',
+        name: 'Strawberry',
         price: 4.99,
         category: 'Fruits',
         image: Strawberry
@@ -74,7 +70,7 @@ const ProductsList = [
         name: 'Kiwi',
         price: 5.25,
         category: 'Fruits',
-        image: Kivi
+        image: Kiwi
     },
     {
         id: 8,
@@ -127,10 +123,10 @@ const ProductsList = [
     },
     {
         id: 15,
-        name: 'Condened Milk',
+        name: 'Condensed Milk',
         price: 5.75,
         category: 'Dairy',
-        image: CondenedMilk
+        image: Milk
     },
     {
         id: 16,
@@ -144,7 +140,7 @@ const ProductsList = [
         name: 'Banana',
         price: 2.99,
         category: 'Fruits',
-        image: Salmon
+        image: Banana
     },
     {
         id: 18,
@@ -155,7 +151,7 @@ const ProductsList = [
     },
     {
         id: 19,
-        name: 'PineApple',
+        name: 'Pineapple',
         price: 6.25,
         category: 'Fruits',
         image: PineApple
@@ -186,7 +182,7 @@ const ProductsList = [
         name: 'Ricotta Cheese',
         price: 9.25,
         category: 'Dairy',
-        image: RicottaCheese
+        image: Cheese
     },
     {
         id: 24,
@@ -201,7 +197,62 @@ const ProductsList = [
         price: 3.25,
         category: 'Vegetables',
         image: LettuceLeaf
-
+    },
+    {
+        id: 26,
+        name: 'King Prawns',
+        price: 16.99,
+        category: 'Seafood',
+        image: Shrimp
+    },
+    {
+        id: 27,
+        name: 'Atlantic Salmon',
+        price: 21.50,
+        category: 'Seafood',
+        image: Salmon
+    },
+    {
+        id: 28,
+        name: 'Tiger Shrimp',
+        price: 14.75,
+        category: 'Seafood',
+        image: Shrimp
+    },
+    {
+        id: 29,
+        name: 'Grilled Tilapia',
+        price: 13.25,
+        category: 'Seafood',
+        image: Tilapia
+    },
+    {
+        id: 30,
+        name: 'Smoked Salmon',
+        price: 24.99,
+        category: 'Seafood',
+        image: Salmon
+    },
+    {
+        id: 31,
+        name: 'Jumbo Shrimp',
+        price: 18.50,
+        category: 'Seafood',
+        image: Shrimp
+    },
+    {
+        id: 32,
+        name: 'Tilapia Whole',
+        price: 9.99,
+        category: 'Seafood',
+        image: Tilapia
+    },
+    {
+        id: 33,
+        name: 'Salmon Steak',
+        price: 22.75,
+        category: 'Seafood',
+        image: Salmon
     },
 ]
 

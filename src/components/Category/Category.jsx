@@ -1,8 +1,8 @@
 import React from 'react'
 import Heading from '../Heading/Heading'
-import FruitsCat from '../../assets/images/fruits-Veggies.png'
+import FruitsCat from '../../assets/images/fruits-veggies.png'
 import SeaFoodCat from '../../assets/images/meat-seafood.png'
-import DairyCat from '../../assets/images/dairy-eggs.png'
+import DairyCat from '../../assets/images/milk.png'
 import { Link } from 'react-router-dom'
 import AnimatedSection from '../AnimatedSection/AnimatedSection'
 

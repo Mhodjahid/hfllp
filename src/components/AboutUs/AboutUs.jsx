@@ -1,6 +1,6 @@
 import React from 'react'
 import AnimatedSection from '../AnimatedSection/AnimatedSection'
-import AboutImage from '../../assets/images/basket-full-vegetables.png'
+import AboutImage from '../../assets/images/grocery.png'
 
 const AboutUs = () => {
     return (
@@ -16,7 +16,7 @@ const AboutUs = () => {
                     <AnimatedSection animation="fade-right" delay={200}>
                         <div className='bg-white p-10 rounded-2xl shadow-2xl'>
                             <h2 className='text-3xl font-bold text-zinc-800 mb-6'>
-                                Welcome to Grocify
+                                Welcome to Highland Feast LLP
                             </h2>
                             <p className='text-zinc-600 text-lg mb-6 leading-relaxed'>
                                 We are dedicated to providing you with the freshest and highest quality organic products. Our mission is to make healthy eating accessible and convenient for everyone.
